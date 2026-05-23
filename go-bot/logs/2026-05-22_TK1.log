@@ -1,0 +1,46 @@
+2026/05/22 10:53:13 [INFO] [TK1] Size priority: largest_first → order: [27.5 27.0 26.5 26.0 25.5 25.0]
+2026/05/22 10:53:13 [INFO] [TK1] Shared size mode: ALL accounts will buy the SAME in-stock size
+2026/05/22 10:53:13 [INFO] [TK1] Starting session for jinbe3110@gmail.com
+2026/05/22 10:53:13 [INFO] [TK1] Setting up browser...
+2026/05/22 10:53:14 [INFO] [TK1] ☢️  Nuclear blocking ACTIVE: assets/eventsource/trackers blocked
+2026/05/22 10:53:14 [INFO] [TK1] Browser ready
+2026/05/22 10:53:14 [INFO] [TK1] Logging in as jinbe3110@gmail.com...
+2026/05/22 10:53:16 [INFO] [TK1] No valid session — performing fresh login...
+2026/05/22 10:53:24 [INFO] [TK1] Login OK → redirected to https://www.sskamo.co.jp/s/
+2026/05/22 10:53:24 [INFO] [TK1] Loading: https://www.sskamo.co.jp/s/g/gKH9351/
+2026/05/22 10:53:26 [INFO] [TK1] Product: TOBACCO STONE ROSES | Price: ￥16,500税込
+2026/05/22 10:53:27 [INFO] [TK1]     25.0   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     25.5   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     26.0   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     26.5   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     27.0   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     27.5   [32m●[0m [42m[37mTARGET[0m
+2026/05/22 10:53:27 [INFO] [TK1]     28.5   [32m●[0m
+2026/05/22 10:53:27 [INFO] [TK1]     24.5   [31m○[0m
+2026/05/22 10:53:27 [INFO] [TK1]     28.0   [32m●[0m
+2026/05/22 10:53:27 [INFO] [TK1]     29.0   [32m●[0m
+2026/05/22 10:53:27 [INFO] [TK1] SIZE 27.5 IN STOCK — claimed by TK1!
+2026/05/22 10:53:27 [INFO] [TK1] Added to cart!
+2026/05/22 10:53:28 [INFO] [TK1] 📋 Purchase agreement page detected — clicking 同意します...
+2026/05/22 10:53:28 [INFO] [TK1] Agreed to purchase terms
+2026/05/22 10:53:31 [INFO] [TK1] Clicked ご注文手続きへ
+2026/05/22 10:53:33 [INFO] [TK1] Already on confirmation page
+2026/05/22 10:53:33 [INFO] [TK1] Looking for 注文を確定する...
+2026/05/22 10:53:34 [INFO] [TK1] Clicking 「ご注文手続きへ」
+2026/05/22 10:53:34 [INFO] [TK1] Waiting for order confirmation page...
+2026/05/22 10:53:35 [INFO] [TK1] ORDER COMPLETE! 注文完了！
+2026/05/22 10:53:35 [INFO] [TK1] Screenshot saved: logs/20260522_105335_TK1_order_complete.png
+2026/05/22 10:53:35 [INFO] [TK1] Session ended | Checks: 1 | Carted: true | Duration: 21s
+2026/05/22 10:53:35 [INFO] [TK1] Purchase complete — closing browser automatically
+2026/05/22 10:53:36 [INFO] [TK1] Cookies saved → cookies/TK1.json (8438 bytes)
+2026/05/22 10:54:27 [INFO] [TK1] Size priority: largest_first → order: [27.5 27.0 26.5 26.0 25.5 25.0]
+2026/05/22 10:54:27 [INFO] [TK1] Shared size mode: ALL accounts will buy the SAME in-stock size
+2026/05/22 10:54:27 [INFO] [TK1] Starting session for jinbe3110@gmail.com
+2026/05/22 10:54:27 [INFO] [TK1] Setting up browser...
+2026/05/22 10:54:28 [INFO] [TK1] Loaded cookies from cookies/TK1.json
+2026/05/22 10:54:28 [INFO] [TK1] ☢️  Nuclear blocking ACTIVE: assets/eventsource/trackers blocked
+2026/05/22 10:54:28 [INFO] [TK1] Browser ready
+2026/05/22 10:54:28 [INFO] [TK1] Logging in as jinbe3110@gmail.com...
+2026/05/22 10:54:33 [INFO] [TK1] Session restored from cookies → already logged in! (https://www.sskamo.co.jp/s/)
+2026/05/22 10:54:33 [INFO] [TK1] Loading: https://www.sskamo.co.jp/s/g/g43020-NS/
+2026/05/22 10:54:50 [WARN] [TK1] Size elements not found (attempt 1): playwright: timeout: Timeout 16000ms exceeded.

@@ -1,0 +1,311 @@
+{
+  "cookies": [
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "gtxvrcfaqmrdijhcxvx1zqjg",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo_browser",
+      "value": "K",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1779533596.378746,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo_agent",
+      "value": "fmXvq72PnM0R40JgtaY9xzfPYqAvrhTguTg2GCJ9CDN7RMvmJxX7Etzp09E6UP27",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1814007195.378824,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo",
+      "value": "Session=335108285\u0026Key=8c2ab448afea778a0774f97ce6584e9e9351b2f528b6a25f1747832981bc273b",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LBSessionCookie",
+      "value": "2393512724.52008.0000",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session-token",
+      "value": "\"L54xHQC82npWEMAWN/2MXQXRF4eRi+YUi+xVoUFXPeHSi7+U5YEp+hmgxjQfa1LKEHnn3dzkitVoJelM3Mfv16lphO/EPqN/uGcs32GdJxLzX8SwGVDseK6DSVoo1+GJpcV8yhi0T+O04orsCShIL+t9+ClL7Rfvn4VVNjMXOoCPuMVi7DY+Rm4xKe1QyZX36zd5VJCryzXWaUCqfWJDeA==\"",
+      "domain": ".amazon.com",
+      "path": "/",
+      "expires": 1810983196.37803,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "session-id",
+      "value": "355-0988830-2643205",
+      "domain": ".amazon.com",
+      "path": "/",
+      "expires": 1810983196.378077,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "session-id-time",
+      "value": "2082758400",
+      "domain": ".amazon.com",
+      "path": "/",
+      "expires": 1810983196.378096,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "session-id-apay",
+      "value": "355-0988830-2643205",
+      "domain": ".amazon.com",
+      "path": "/",
+      "expires": 1810983196.378111,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "apay-session-set",
+      "value": "A35R7q%2FuuyW0rpKe6gMfmvV%2Fhg8Z%2Bb7h9j9eybumrhERlhJ4Bz%2FZJ8msCV5hwQU%3D",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1810983196,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "ja_JP",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1779533615,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ledgerCurrency",
+      "value": "JPY",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1779533615,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "revico-visitor-id",
+      "value": "24f13611-e29c-4f8b-8b3d-b3d0223f3e1d",
+      "domain": "show.revico.jp",
+      "path": "/",
+      "expires": 1814007215.307429,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "revico-visitor-id",
+      "value": "24f13611-e29c-4f8b-8b3d-b3d0223f3e1d",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1814007215.306786,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo_secure",
+      "value": "SecureKey=fb941448fdfb338d3225b141454bfa2abe7692f21b5fdf2d824b1dcb40d668c8",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "IsPartialLogin",
+      "value": "True",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1787223198.29722,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "PartialLoginKey",
+      "value": "AFBXTw5TfJXtOkgcb6ljzvfuZmJFYbafrsMncAVRtI+IhtSSNgOgpy+GXTOLpsiL",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1787223198.297235,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TEMP___11",
+      "value": "1WH4eG7u1on7KJOW/o5RWuF263wQc/ee3JKhI+f+yyioKK2dlVf0qg==",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1787223198.297257,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo_rl",
+      "value": "0GSYksKVNRebz6AyHD9aYcOfcOzj1MTq1aOlmeNhxOBlNeq1U4pjndqCTth98i4O",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1782039198.297277,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "silveregg_cookie",
+      "value": "c5c36x2h74mp98pj",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1814007215.22163,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LEAVEHISTORY",
+      "value": "0",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1814007205.623625,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "vsm_session_key",
+      "value": "9a9852cb-cb1c-4b30-bda1-06fe82a40a44#2f77e77d-82ac-6981-c2aa-53857e25409a",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1813575203.023578,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vsm_session_alive",
+      "value": "true",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1779533603.023904,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ai_user",
+      "value": "zWMx+cXi1ccX/ulwtOIlgR|2026-05-22T10:53:23.126Z",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1810983203.127345,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "BQAYvyYIVvpDixC8nuvXsE|1779447203132|1779447203132",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1779533603.132808,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ITEMHISTORY",
+      "value": "KH9351",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1787223205.623265,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sskamo_ReturnUrl",
+      "value": "url=https%3a%2f%2fwww.sskamo.co.jp%2fs%2fg%2fgKH9351%2f",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "silveregg_cookie_exp_date",
+      "value": "Wed, 14 Feb 2029 10:53:35 GMT",
+      "domain": "www.sskamo.co.jp",
+      "path": "/",
+      "expires": 1814007215.223551,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.sskamo.co.jp",
+      "localStorage": [
+        {
+          "name": "authStore",
+          "value": "{\"tenantId\":\"9a9852cb-cb1c-4b30-bda1-06fe82a40a44\"}"
+        },
+        {
+          "name": "vsm_unique_id",
+          "value": "{\"guestId\":\"guest_9a9852cb-cb1c-4b30-bda1-06fe82a40a44#4ae84878-9cb9-4604-97ab-94b04e380300\",\"updatedAt\":\"2026-05-22T10:53:26.215Z\",\"stateChanged\":false}"
+        },
+        {
+          "name": "vsm_product_history_9a9852cb-cb1c-4b30-bda1-06fe82a40a44",
+          "value": "[{\"productId\":\"KH9351\",\"itemGroupId\":\"KH9351\",\"pageUrl\":\"https://www.sskamo.co.jp/s/g/gKH9351/\",\"viewedAt\":1779447206206}]"
+        },
+        {
+          "name": "revico-visitor-id",
+          "value": "24f13611-e29c-4f8b-8b3d-b3d0223f3e1d"
+        },
+        {
+          "name": "revico_reflect_hist",
+          "value": "[{\"id\":\"57cfc41e-9b9c-403d-9d69-e061b0d38e91_24f13611-e29c-4f8b-8b3d-b3d0223f3e1d\",\"ts\":1779447202725}]"
+        }
+      ]
+    }
+  ]
+}

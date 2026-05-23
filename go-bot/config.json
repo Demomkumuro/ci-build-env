@@ -1,0 +1,27 @@
+{
+    "product_url": "https://www.sskamo.co.jp/s/g/g43020-NS/",
+    "target_sizes": [
+        "25.0",
+        "25.5",
+        "26.0",
+        "26.5",
+        "27.0",
+        "27.5"
+    ],
+    "size_priority": "largest_first",
+    "drop_time": "",
+    "check_interval_seconds": 5,
+    "auto_add_to_cart": true,
+    "auto_checkout": true,
+    "close_after_purchase": true,
+    "shared_size_mode": true,
+    "cookies_file": "cookies.json",
+    "cookies_dir": "cookies",
+    "block_resources": true,
+    "max_concurrent": 3,
+    "headless": true,
+    "notification_sound": true,
+    "max_retries": 3,
+    "timeout_ms": 16000,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+}
